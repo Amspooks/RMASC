@@ -52,6 +52,16 @@ nav {
     color: var(--primary);
 }
 
+.nav-links a {
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-links a:hover {
+    background-color: rgba(122, 31, 61, 0.08);
+}
+
 /* HERO */
 header {
     background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
