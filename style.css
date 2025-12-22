@@ -255,3 +255,57 @@ section h2 {
     text-align: center;
     margin-bottom: 30px;
 }
+/* STAGGERED SECTIONS */
+section:nth-of-type(even) .card,
+section:nth-of-type(even) .highlight-card {
+    margin-left: auto;       /* pushes card to the right */
+    margin-right: 0;
+}
+
+section:nth-of-type(odd) .card,
+section:nth-of-type(odd) .highlight-card {
+    margin-left: 0;
+    margin-right: auto;      /* pushes card to the left */
+}
+
+/* Optional: Add slight rotation for flair */
+.highlight-card,
+.card {
+    transition: transform 0.3s ease;
+}
+
+section:nth-of-type(even) .card:hover,
+section:nth-of-type(even) .highlight-card:hover {
+    transform: translateY(-10px) rotate(-1deg);
+}
+
+section:nth-of-type(odd) .card:hover,
+section:nth-of-type(odd) .highlight-card:hover {
+    transform: translateY(-10px) rotate(1deg);
+}
+
+/* Reduce empty vertical spacing by tightening margins */
+section {
+    padding: 50px 20px;       /* slightly less than before */
+}
+
+.card {
+    margin-bottom: 40px;
+}
+
+/* Spotlight section already horizontal, so add slight offset to first card */
+.spotlight-container .responsive:first-child {
+    margin-left: 10px;
+}
+
+/* For mobile, remove stagger and keep centered */
+@media only screen and (max-width: 768px) {
+    section:nth-of-type(even) .card,
+    section:nth-of-type(even) .highlight-card,
+    section:nth-of-type(odd) .card,
+    section:nth-of-type(odd) .highlight-card {
+        margin-left: auto;
+        margin-right: auto;
+        transform: none;
+    }
+}
