@@ -9,26 +9,19 @@
     box-sizing: border-box;
 }
 
+
+/* GENERAL */
 body {
     margin: 0;
     font-family: "Segoe UI", Helvetica, Arial, sans-serif;
-    background: linear-gradient(
-        180deg,
-        #ffe294 0%,
-        #fff2c6 45%,
-        #f4f4f6 100%
-    );
-    color: var(--dark);
+    background: linear-gradient(180deg, #ffe294 0%, #fff2c6 45%, #f4f4f6 100%);
+    color: #1f1f1f;
     line-height: 1.7;
 }
 
 /* NAVIGATION BAR */
 nav {
-    background: linear-gradient(
-        180deg,
-        #ffe294 0%,
-        #ffe8ad 100%
-    );
+    background: linear-gradient(180deg, #ffe294 0%, #ffe8ad 100%);
     box-shadow: 0 2px 10px rgba(0,0,0,0.08);
 }
 
@@ -42,41 +35,102 @@ nav {
 }
 
 .nav-logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
     font-weight: bold;
-    font-size: 1.1rem;
-    color: var(--primary);
+    color: #7a1f3d;
 }
 
 .nav-links a {
     margin-left: 20px;
     text-decoration: none;
-    color: var(--dark);
+    color: #1f1f1f;
     font-weight: 500;
-
-        /* new outline style */
-    border: 1px solid black;   /* simple black line */
-    padding: 6px 12px;         /* spacing inside the button */
-    border-radius: 4px;        /* slightly rounded corners */
+    border: 1px solid black;
+    padding: 6px 12px;
+    border-radius: 4px;
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .nav-links a:hover {
-    color: var(--primary);
+    background-color: rgba(122,31,61,0.08);
+    color: #7a1f3d;
 }
 
-.nav-links a {
-    padding: 8px 14px;
-    border-radius: 6px;
-    transition: background-color 0.2s ease, color 0.2s ease;
+/* HERO */
+header.hero {
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("rmasc-logo.jpg") center / cover;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
 }
 
-.nav-links a:hover {
-    background-color: rgba(122, 31, 61, 0.08);
+/* PANEL SECTIONS */
+section.panel {
+    background: linear-gradient(135deg, #fff2c6, #ffe294);
+    border-radius: 20px;
+    padding: 50px 20px;
+    margin: 40px auto;
+    max-width: 1000px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    text-align: center;
 }
 
+/* SPLIT SECTION */
+.split-section {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 40px;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.split-section.reverse {
+    flex-direction: row-reverse;
+}
+
+.split-section .text {
+    width: 55%;
+}
+
+.split-section .image {
+    width: 45%;
+}
+
+.split-section img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* SPOTLIGHT TITLE */
+.spotlight-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+/* FOOTER */
+footer {
+    background-color: #1e1e1e;
+    color: #ccc;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 0.9rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .split-section {
+        flex-direction: column;
+        text-align: center;
+    }
+    .split-section .text, .split-section .image {
+        width: 100%;
+    }
+}
 /* HERO */
 header {
     background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
