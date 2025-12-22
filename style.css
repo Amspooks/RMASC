@@ -55,6 +55,12 @@ nav {
     text-decoration: none;
     color: var(--dark);
     font-weight: 500;
+
+        /* new outline style */
+    border: 1px solid black;   /* simple black line */
+    padding: 6px 12px;         /* spacing inside the button */
+    border-radius: 4px;        /* slightly rounded corners */
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .nav-links a:hover {
