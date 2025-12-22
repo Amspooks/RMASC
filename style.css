@@ -154,4 +154,7 @@ div.desc {
 .spotlight-title {
     text-align: center;
 }
-
+logo {
+    height: 40px; /* Adjust the size of your logo */
+    width: auto;
+}
