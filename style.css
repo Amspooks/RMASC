@@ -363,3 +363,55 @@ section {
         transform: none;
     }
 }
+/* JOIN RMASC */
+.join-rmasc {
+    background: #fff0b3;
+    text-align: center;
+    padding: 60px 20px;
+    border-radius: 20px;
+    margin: 50px auto;
+    max-width: 800px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.join-rmasc h2 {
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.join-rmasc p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+.join-rmasc a {
+    display: inline-block;
+    padding: 14px 28px;
+    background: var(--primary);
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.join-rmasc a:hover {
+    background: #9f2a4d;
+}
+
+/* SPLIT SECTION ALTERNATION */
+.split-section.reverse {
+    flex-direction: row-reverse;
+}
+
+@media (max-width: 900px) {
+    .split-section, .split-section.reverse {
+        flex-direction: column;
+        text-align: center;
+    }
+    .split-section .text, .split-section .image,
+    .split-section.reverse .text, .split-section.reverse .image {
+        width: 100%;
+    }
+}
+
