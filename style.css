@@ -151,3 +151,7 @@ div.desc {
   display: table;
   clear: both;
 }
+.spotlight-title {
+    text-align: center;
+}
+
