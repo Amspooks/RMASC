@@ -181,6 +181,16 @@ div.desc {
   }
 }
 
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    section h2 {
+        font-size: 1.5rem;
+    }
+}
+
+
 .clearfix:after {
   content: "";
   display: table;
