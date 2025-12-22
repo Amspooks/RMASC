@@ -96,6 +96,13 @@ h2 {
     margin-bottom: 20px;
 }
 
+.card h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+
 /* CARDS */
 .card {
     background: white;
