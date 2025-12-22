@@ -89,39 +89,6 @@ h2 {
     gap: 25px;
 }
 
-/* EXPANDABLE LEADER CARDS */
-.leader-card summary {
-    cursor: pointer;
-    list-style: none;
-}
-
-.leader-card summary::-webkit-details-marker {
-    display: none;
-}
-
-.leader-card h3 {
-    margin: 0 0 8px 0;
-    color: var(--primary);
-}
-
-.leader-card p {
-    margin: 0;
-    font-size: 0.95rem;
-}
-
-.leader-card ul {
-    margin-top: 20px;
-    padding-left: 25px;
-}
-
-.leader-card li {
-    margin-bottom: 8px;
-}
-
-.leader-card[open] {
-    border-left: 6px solid var(--primary);
-}
-
 /* FOOTER */
 footer {
     background-color: #1e1e1e;
@@ -129,4 +96,12 @@ footer {
     text-align: center;
     padding: 30px 20px;
     font-size: 0.9rem;
+}
+.card ul {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.card li {
+    margin-bottom: 8px;
 }
