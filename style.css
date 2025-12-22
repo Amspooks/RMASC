@@ -12,14 +12,23 @@
 body {
     margin: 0;
     font-family: "Segoe UI", Helvetica, Arial, sans-serif;
-    background-color: var(--light);
+    background: linear-gradient(
+        180deg,
+        #ffe294 0%,
+        #fff2c6 45%,
+        #f4f4f6 100%
+    );
     color: var(--dark);
     line-height: 1.7;
 }
 
 /* NAVIGATION BAR */
 nav {
-    background-color: white;
+    background: linear-gradient(
+        180deg,
+        #ffe294 0%,
+        #ffe8ad 100%
+    );
     box-shadow: 0 2px 10px rgba(0,0,0,0.08);
 }
 
