@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RMASC | Rocky Mountain AAPI Student Coalition</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root {
+            --primary: #7a1f3d;
+            --secondary: #2c2c2c;
+            --light: #f4f4f6;
+            --accent: #d1bfa7;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+            background-color: var(--light);
+            color: var(--secondary);
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(
+                rgba(0,0,0,0.45),
+                rgba(0,0,0,0.45)
+            ),
+            url("https://images.unsplash.com/photo-1520975916090-3105956dac38") center/cover;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: auto;
+            opacity: 0.95;
+        }
+
+        section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 70px 20px;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .mission {
+            background: white;
+            padding: 40px;
+            border-left: 6px solid var(--primary);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .roles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .role-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+            transition: transform 0.2s ease;
+        }
+
+        .role-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .role-card h3 {
+            margin-top: 0;
+            color: var(--primary);
+        }
+
+        .role-card ul {
+            padding-left: 20px;
+        }
+
+        .role-card li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            background-color: #1e1e1e;
+            color: #ccc;
+            padding: 30px 20px;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        footer span {
+            color: var(--accent);
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Rocky Mountain AAPI Student Coalition</h1>
+    <p>
+        A student-led coalition empowering Asian American, Native Hawaiian, and
+        Pacific Islander students across the Rocky Mountain region.
+    </p>
+</header>
+
+<section>
+    <h2>Our Mission</h2>
+    <div class="mission">
+        <p>
+            The Rocky Mountain AAPI Student Coalition (RMASC) is dedicated to empowering
+            and uplifting Asian American, Native Hawaiian, and Pacific Islander (AANHPI)
+            students across the Rocky Mountain region. Through advocacy, leadership
+            development, and community engagement, RMASC amplifies student voices,
+            fosters solidarity, and creates opportunities for AANHPI youth to thrive.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Student Core Leadership</h2>
+
+    <div class="roles-grid">
+
+        <div class="role-card">
+            <h3>President</h3>
+            <ul>
+                <li>Lead the vision, mission, and strategic direction of RMASC</li>
+                <li>Facilitate coalition meetings and decision-making</li>
+                <li>Represent RMASC in partnerships and public forums</li>
+                <li>Oversee recruitment and mentorship of student leaders</li>
+                <li>Support fundraising and organizational growth</li>
+            </ul>
+        </div>
+
+        <div class="role-card">
+            <h3>Secretary</h3>
+            <ul>
+                <li>Organize meetings and manage communications</li>
+                <li>Record and distribute meeting minutes</li>
+                <li>Maintain documentation and deadlines</li>
+                <li>Support event logistics and outreach</li>
+            </ul>
+        </div>
+
+        <div class="role-card">
+            <h3>Treasurer</h3>
+            <ul>
+                <li>Manage budgets, expenses, and income</li>
+                <li>Provide financial reports to leaders</li>
+                <li>Ensure financial transparency and accountability</li>
+                <li>Collaborate with fiscal sponsor liaison</li>
+            </ul>
+        </div>
+
+        <div class="role-card">
+            <h3>Social Media Coordinator</h3>
+            <ul>
+                <li>Create and manage engaging content</li>
+                <li>Maintain consistent posting schedules</li>
+                <li>Highlight student voices and advocacy efforts</li>
+                <li>Grow RMASC’s online presence</li>
+            </ul>
+        </div>
+
+        <div class="role-card">
+            <h3>Outreach Coordinator</h3>
+            <ul>
+                <li>Build partnerships with schools and organizations</li>
+                <li>Recruit new members and chapters</li>
+                <li>Represent RMASC at community events</li>
+                <li>Gather feedback to strengthen engagement</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>
+        © Rocky Mountain AAPI Student Coalition · <span>RMASC</span>
+    </p>
+</footer>
+
+</body>
+</html>
